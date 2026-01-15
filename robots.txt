@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://willowy-kelpie-92c606.netlify.app/sitemap.xml
